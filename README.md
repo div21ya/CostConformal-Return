@@ -62,6 +62,7 @@ The demo is dependency-free and runs in any modern browser.
 python3 -m http.server 8000
 ```
 LIVE DEMO https://div21ya.github.io/CostConformal-Return/
+
 Open [http://localhost:8000/live_demo/](http://localhost:8000/live_demo/).
 
 It includes project-stage navigation, model comparison, calibration information, adjustable CRC risk targets, category-aware results, subgroup burden, and future-period monitoring.
