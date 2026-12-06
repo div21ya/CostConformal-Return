@@ -76,7 +76,7 @@ quarto render 13_extended_statistical_analysis.qmd
 ```
 
 
-<<<<<<< HEAD
+HEAD
 =======
 ## Deploy the live demo with GitHub Pages
 
